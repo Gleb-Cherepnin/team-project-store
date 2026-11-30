@@ -96,3 +96,32 @@ it('does not add invalid quantities', () => {
   for (const quantity of [0, -1, 1.5, NaN]) addCartItem({ ...item, quantity });
   expect(getCart()).toEqual([]);
 });
+
+it('calculates totals for multiple products without a promo code', () => {
+  const items = [
+    { ...item, id: 'product-1', price: 12.5, quantity: 2 },
+    { ...item, id: 'product-2', price: 7.25, quantity: 3 },
+  ];
+
+  const result = calculateCartTotals(items);
+
+  expect(result).toEqual({
+    subtotal: 46.75,
+    discount: 0,
+    total: 46.75,
+    discountApplied: false,
+  });
+});
+
+it('a half-cent discount up to whole cent', () => {
+  const items = [{ ...item, id: 'product-1', price: 0.35, quantity: 1 }];
+
+  const result = calculateCartTotals(items, 'SALE10');
+
+  expect(result).toEqual({
+    subtotal: 0.35,
+    discount: 0.04,
+    total: 0.31,
+    discountApplied: true,
+  });
+});
