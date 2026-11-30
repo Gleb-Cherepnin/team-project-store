@@ -1,4 +1,4 @@
-# Project Submission — Gleb Cherepnin
+# Project Submission — Ivan Eroshin
 
 ## English Version
 
@@ -31,7 +31,13 @@ Krist is an educational online store where users can browse products, search and
 - **Deployment:** [Krist — Online Store](https://clever-clafoutis-c01e6e.netlify.app)
 - **Repository:** [GitHub Repository](https://github.com/Gleb-Cherepnin/team-project-store)
 - **Task Board:** [Jira Board](https://itseroshin.atlassian.net/jira/software/projects/KAN/boards/2?filter=&groupBy=none)
-- **Candidate Interview:** [YouTube Video](https://youtu.be/zHzAiID-7F0)
+- **Candidate Interview:** [YouTube Video](https://youtu.be/81UiagoDk_c)
+
+Interview timestamps:
+00:00 Introduction
+01:50 Project
+11:43 Questions
+16:08 Live coding
 
 ### Project Timeline
 
@@ -67,13 +73,19 @@ Krist — это образовательный интернет-магазин,
 - Написание модульных тестов для корзины и каталога.
 - Исправление интерфейса и стилей профиля.
 
+Таймкоды интервью:
+00:00 Знакомство
+01:50 Проект
+11:43 Вопросы
+16:08 Live coding
+
 ### Ссылки
 
 - **Задание проекта:** [RS School — Team Project Interview](https://github.com/rolling-scopes-school/tasks/blob/master/fullstack-engineering/tasks/team-project-interview/README.md)
 - **Деплой:** [Krist — Online Store](https://clever-clafoutis-c01e6e.netlify.app)
 - **Репозиторий:** [GitHub Repository](https://github.com/Gleb-Cherepnin/team-project-store)
 - **Доска задач:** [Jira Board](https://itseroshin.atlassian.net/jira/software/projects/KAN/boards/2?filter=&groupBy=none)
-- **Интервью в роли кандидата:** [YouTube Video](https://youtu.be/zHzAiID-7F0)
+- **Интервью в роли кандидата:** [YouTube Video](https://youtu.be/81UiagoDk_c)
 
 ### Сроки проекта
 
