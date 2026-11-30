@@ -34,10 +34,10 @@ Krist is an educational online store where users can browse products, search and
 - **Candidate Interview:** [YouTube Video](https://youtu.be/81UiagoDk_c)
 
 Interview timestamps:
-00:00 Introduction
-01:50 Project
-11:43 Questions
-16:08 Live coding
+- 00:00 Introduction
+- 01:50 Project
+- 11:43 Questions
+- 16:08 Live coding
 
 ### Project Timeline
 
@@ -74,10 +74,10 @@ Krist — это образовательный интернет-магазин,
 - Исправление интерфейса и стилей профиля.
 
 Таймкоды интервью:
-00:00 Знакомство
-01:50 Проект
-11:43 Вопросы
-16:08 Live coding
+- 00:00 Знакомство
+- 01:50 Проект
+- 11:43 Вопросы
+- 16:08 Live coding
 
 ### Ссылки
 
